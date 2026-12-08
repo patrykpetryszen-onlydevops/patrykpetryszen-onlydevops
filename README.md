@@ -23,27 +23,33 @@ I've been automating since 2018, long before automation became the default way t
 
 ## Toolbox
 
-**Cloud, IaC & CI/CD**
+**Cloud & infrastructure**
 
-![AWS, Terraform, Kubernetes, GitLab, GitHub, Ansible, Docker](https://skillicons.dev/icons?i=aws,terraform,k8s,gitlab,github,ansible,docker)
+<img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS"> <img src="https://skillicons.dev/icons?i=cloudflare" height="48" alt="Cloudflare"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/proxmox.png" height="48" alt="Proxmox"> <img src="https://skillicons.dev/icons?i=nginx" height="48" alt="NGINX">
 
-AWS · Terraform · Kubernetes · GitLab · GitHub · Ansible · Docker
+AWS · Cloudflare · Proxmox · NGINX
 
-**OS, scripting & observability**
+**Automation, IaC & CI/CD**
 
-![Linux, Bash, Python, Prometheus, Grafana, NGINX, Cloudflare](https://skillicons.dev/icons?i=linux,bash,py,prometheus,grafana,nginx,cloudflare)
+<img src="https://skillicons.dev/icons?i=terraform" height="48" alt="Terraform"> <img src="https://skillicons.dev/icons?i=ansible" height="48" alt="Ansible"> <img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash"> <img src="https://skillicons.dev/icons?i=py" height="48" alt="Python"> <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"> <img src="https://skillicons.dev/icons?i=gitlab" height="48" alt="GitLab"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/argocd.png" height="48" alt="Argo CD">
 
-Linux · Bash · Python · Prometheus · Grafana · NGINX · Cloudflare
+Terraform · Ansible · Bash · Python · GitHub · GitLab · Argo CD
 
-**Platform engineering & observability**
+**Linux, containers & Kubernetes**
 
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/argocd.png" height="48" alt="Argo CD"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/crossplane.png" height="48" alt="Crossplane"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/talos-os.png" height="48" alt="Talos Linux"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/datadog.png" height="48" alt="Datadog">
+<img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"> <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker"> <img src="https://skillicons.dev/icons?i=k8s" height="48" alt="Kubernetes"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/talos-os.png" height="48" alt="Talos Linux">
 
-Argo CD · Proxmox · Talos Linux · Datadog
+Linux · Docker · Kubernetes · Talos Linux
+
+**Observability**
+
+<img src="https://skillicons.dev/icons?i=prometheus" height="48" alt="Prometheus"> <img src="https://skillicons.dev/icons?i=grafana" height="48" alt="Grafana"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/datadog.png" height="48" alt="Datadog">
+
+Prometheus · Grafana · Datadog
 
 **Security & AI automation**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/vault-white.svg"><img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/vault.svg" height="48" alt="HashiCorp Vault"></picture> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/wiz.png" height="48" alt="Wiz"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/armorcode.png" height="48" alt="ArmorCode"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/n8n.png" height="48" alt="n8n"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/zapier.png" height="48" alt="Zapier">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/vault-white.svg"><img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/vault.svg" height="48" alt="HashiCorp Vault"></picture> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/wiz.png" height="48" alt="Wiz"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/armorcode.png" height="48" alt="ArmorCode"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/n8n.png" height="48" alt="n8n"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/claude-code.png" height="48" alt="Claude Code">
 
 HashiCorp Vault · Wiz · ArmorCode · n8n · Claude Code
 
