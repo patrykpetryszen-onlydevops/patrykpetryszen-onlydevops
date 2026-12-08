@@ -1,22 +1,22 @@
 {
   "url": "https://onlydevops.pl",
-  "measured_at": "2026-12-07T16:56:29+00:00",
+  "measured_at": "2026-12-08T16:39:47+00:00",
   "mobile": {
     "performance": 99,
     "accessibility": 93,
     "seo": 100,
-    "first_contentful_paint_ms": 937,
-    "largest_contentful_paint_ms": 2251,
+    "first_contentful_paint_ms": 957,
+    "largest_contentful_paint_ms": 2101,
     "total_blocking_time_ms": 0,
     "cumulative_layout_shift": 0
   },
   "desktop": {
     "performance": 100,
-    "accessibility": 97,
+    "accessibility": 96,
     "seo": 100,
-    "first_contentful_paint_ms": 270,
-    "largest_contentful_paint_ms": 560,
+    "first_contentful_paint_ms": 272,
+    "largest_contentful_paint_ms": 406,
     "total_blocking_time_ms": 0,
-    "cumulative_layout_shift": 0.001
+    "cumulative_layout_shift": 0.0
   }
 }
