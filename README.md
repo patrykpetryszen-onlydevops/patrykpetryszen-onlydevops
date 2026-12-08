@@ -37,20 +37,13 @@ Linux · Bash · Python · Prometheus · Grafana · NGINX · Cloudflare
 
 **Platform engineering & observability**
 
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/argocd.png" height="48" alt="Argo CD">
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/crossplane.png" height="48" alt="Crossplane">
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/talos-os.png" height="48" alt="Talos Linux">
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/datadog.png" height="48" alt="Datadog">
+<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/argocd.png" height="48" alt="Argo CD"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/crossplane.png" height="48" alt="Crossplane"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/talos-os.png" height="48" alt="Talos Linux"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/datadog.png" height="48" alt="Datadog">
 
 Argo CD · Crossplane · Talos Linux · Datadog
 
 **Security & AI automation**
 
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/vault.png" height="48" alt="HashiCorp Vault">
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/wiz.png" height="48" alt="Wiz">
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/armorcode.png" height="48" alt="ArmorCode">
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/n8n.png" height="48" alt="n8n">
-<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/zapier.png" height="48" alt="Zapier">
+<img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/vault.png" height="48" alt="HashiCorp Vault"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/wiz.png" height="48" alt="Wiz"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/armorcode.png" height="48" alt="ArmorCode"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/n8n.png" height="48" alt="n8n"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/zapier.png" height="48" alt="Zapier">
 
 HashiCorp Vault · Wiz · ArmorCode · n8n · Zapier
 
