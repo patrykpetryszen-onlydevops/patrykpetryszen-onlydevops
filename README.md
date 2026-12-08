@@ -37,9 +37,9 @@ Terraform · Ansible · Bash · Python · GitHub · GitLab · Argo CD
 
 **Linux, containers & Kubernetes**
 
-<img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"> <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker"> <img src="https://skillicons.dev/icons?i=k8s" height="48" alt="Kubernetes"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/talos-os.png" height="48" alt="Talos Linux">
+<img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"> <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker"> <img src="https://skillicons.dev/icons?i=k8s" height="48" alt="Kubernetes"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/talos-os.png" height="48" alt="Talos Linux"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/aws-ecs.svg" height="48" alt="AWS ECS"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/aws-fargate.svg" height="48" alt="AWS Fargate">
 
-Linux · Docker · Kubernetes · Talos Linux
+Linux · Docker · Kubernetes · Talos Linux · AWS ECS · AWS Fargate
 
 **Observability**
 
