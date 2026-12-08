@@ -39,7 +39,7 @@ Linux · Bash · Python · Prometheus · Grafana · NGINX · Cloudflare
 
 <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/argocd.png" height="48" alt="Argo CD"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/crossplane.png" height="48" alt="Crossplane"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/talos-os.png" height="48" alt="Talos Linux"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/datadog.png" height="48" alt="Datadog">
 
-Argo CD · Crossplane · Talos Linux · Datadog
+Argo CD · Proxmox · Talos Linux · Datadog
 
 **Security & AI automation**
 
