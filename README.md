@@ -25,9 +25,9 @@ I've been automating since 2018, long before automation became the default way t
 
 **Cloud, IaC & CI/CD**
 
-![AWS, Terraform, Kubernetes, GitLab, Ansible, Docker](https://skillicons.dev/icons?i=aws,terraform,k8s,gitlab,ansible,docker)
+![AWS, Terraform, Kubernetes, GitLab, GitHub, Ansible, Docker](https://skillicons.dev/icons?i=aws,terraform,k8s,gitlab,github,ansible,docker)
 
-AWS · Terraform · Kubernetes · GitLab CI/CD · Ansible · Docker
+AWS · Terraform · Kubernetes · GitLab CI/CD · GitHub · Ansible · Docker
 
 **OS, scripting & observability**
 
@@ -35,7 +35,21 @@ AWS · Terraform · Kubernetes · GitLab CI/CD · Ansible · Docker
 
 Linux · Bash · Python · Prometheus · Grafana · NGINX · Cloudflare
 
-Also working with Argo CD, Crossplane, HashiCorp Vault, Datadog and Talos Linux, plus AI and security tooling such as n8n, Wiz and ArmorCode.
+**Platform engineering & observability**
+
+![Argo CD](https://img.shields.io/badge/Argo%20CD-2B3137?style=flat-square&logo=argo&logoColor=white)
+![Crossplane](https://img.shields.io/badge/Crossplane-2B3137?style=flat-square)
+![Talos Linux](https://img.shields.io/badge/Talos%20Linux-2B3137?style=flat-square&logo=talos&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-2B3137?style=flat-square&logo=datadog&logoColor=white)
+
+**Security & AI automation**
+
+![HashiCorp Vault](https://img.shields.io/badge/HashiCorp%20Vault-2B3137?style=flat-square&logo=vault&logoColor=white)
+![Wiz](https://img.shields.io/badge/Wiz-2B3137?style=flat-square)
+![ArmorCode](https://img.shields.io/badge/ArmorCode-2B3137?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-2B3137?style=flat-square&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-2B3137?style=flat-square&logo=zapier&logoColor=white)
+![Writecream](https://img.shields.io/badge/Writecream-2B3137?style=flat-square)
 
 ## 📊 Website performance · [onlydevops.pl](https://onlydevops.pl)
 
