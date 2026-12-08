@@ -45,7 +45,7 @@ Argo CD · Proxmox · Talos Linux · Datadog
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/vault-white.svg"><img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/vault.svg" height="48" alt="HashiCorp Vault"></picture> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/wiz.png" height="48" alt="Wiz"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/armorcode.png" height="48" alt="ArmorCode"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/n8n.png" height="48" alt="n8n"> <img src="https://raw.githubusercontent.com/patrykpetryszen-onlydevops/patrykpetryszen-onlydevops/main/assets/icons/zapier.png" height="48" alt="Zapier">
 
-HashiCorp Vault · Wiz · ArmorCode · n8n 
+HashiCorp Vault · Wiz · ArmorCode · n8n · Claude Code
 
 ## 📊 Website performance · [onlydevops.pl](https://onlydevops.pl)
 
