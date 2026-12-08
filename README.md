@@ -27,7 +27,7 @@ I've been automating since 2018, long before automation became the default way t
 
 ![AWS, Terraform, Kubernetes, GitLab, GitHub, Ansible, Docker](https://skillicons.dev/icons?i=aws,terraform,k8s,gitlab,github,ansible,docker)
 
-AWS · Terraform · Kubernetes · GitLab CI/CD · GitHub · Ansible · Docker
+AWS · Terraform · Kubernetes · GitLab · GitHub · Ansible · Docker
 
 **OS, scripting & observability**
 
