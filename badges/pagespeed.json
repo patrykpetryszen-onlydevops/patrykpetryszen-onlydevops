@@ -1,6 +1,6 @@
 {
   "url": "https://onlydevops.pl",
-  "measured_at": "2026-12-20T10:47:19+00:00",
+  "measured_at": "2026-12-21T12:56:03+00:00",
   "mobile": {
     "performance": 97,
     "accessibility": 100,
@@ -14,8 +14,8 @@
     "performance": 100,
     "accessibility": 100,
     "seo": 100,
-    "first_contentful_paint_ms": 471,
-    "largest_contentful_paint_ms": 596,
+    "first_contentful_paint_ms": 481,
+    "largest_contentful_paint_ms": 566,
     "total_blocking_time_ms": 0,
     "cumulative_layout_shift": 0.0
   }
